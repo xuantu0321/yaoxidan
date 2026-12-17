@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170f2b">
+<title>姚喜丹 · 22岁生日快乐</title>
+<style>
+:root{--pink:#ff9eb5;--rose:#ed668b;--gold:#f8dca0;--cream:#fff8f1;--ink:#39243f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:#fff8fb;font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 50% 0%,#49305f 0%,#211832 45%,#100d20 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#ffd7e2 1px,transparent 1px);background-size:83px 83px,127px 127px;background-position:0 0,38px 55px}
+.ambient{position:fixed;width:380px;height:380px;border-radius:50%;filter:blur(85px);opacity:.2;pointer-events:none}
+.a1{background:#e85b91;top:-180px;left:-100px}.a2{background:#8c69dc;right:-170px;bottom:-170px}
+.scene{min-height:100svh;display:grid;place-items:center;padding:42px 18px;perspective:1500px;position:relative}
+.scene-inner{width:min(900px,100%);transform-style:preserve-3d;transition:transform .18s ease-out}
+.heading{text-align:center;margin:0 auto 30px;position:relative;z-index:2}
+.kicker{font-size:11px;letter-spacing:5px;color:#e8b6ca;text-transform:uppercase}
+.heading h1{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:clamp(28px,5vw,43px);letter-spacing:5px;margin:12px 0 7px;text-shadow:0 4px 24px #ff8ead55}
+.heading p{margin:0;color:#c9b3d2;font-size:13px;letter-spacing:2px}
+.stage{position:relative;width:min(760px,100%);margin:auto;transform-style:preserve-3d}
+.stage:before{content:"";position:absolute;inset:8% 12% -2%;background:#e86b9c;filter:blur(75px);opacity:.2;transform:translateZ(-90px)}
+.card-shell{position:relative;min-height:520px;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.2,.8,.2,1);border-radius:28px}
+.card-shell.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;min-height:520px;border-radius:28px;overflow:hidden;backface-visibility:hidden;border:1px solid #ffffff35;box-shadow:0 35px 80px #07051099, inset 0 1px #ffffff70}
+.front{background:linear-gradient(135deg,#fff8f3 0%,#ffe8ef 52%,#f8dce8 100%);color:var(--ink)}
+.back{transform:rotateY(180deg);background:linear-gradient(145deg,#fffaf2,#f8e6f0 62%,#eee2fa);color:var(--ink)}
+.front:before,.back:before{content:"";position:absolute;inset:13px;border:1px solid #dca4b777;border-radius:19px;pointer-events:none}
+.front:after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;right:-145px;top:-185px;background:radial-gradient(circle,#fff 0%,#f5bfd0 48%,transparent 70%);opacity:.8}
+.front-content,.back-content{position:relative;z-index:1;min-height:520px;padding:clamp(28px,6vw,58px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.seal{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;border:1px solid #d79bad;color:#bd6683;font-family:Georgia,serif;font-size:28px;box-shadow:0 8px 22px #b95f7b25,inset 0 0 0 5px #fff8f2;margin-bottom:16px;transform:translateZ(32px)}
+.small-line{font-size:12px;letter-spacing:4px;color:#a86a7e}
+.number{font-family:Georgia,serif;font-size:clamp(105px,20vw,160px);line-height:.95;color:#d76f91;text-shadow:0 5px 0 #f6c6d3,0 13px 22px #b65b7d44;margin:7px 0 0;transform:translateZ(55px)}
+.number span{font-family:"Microsoft YaHei",sans-serif;font-size:25px;letter-spacing:4px;color:#ad6d80;text-shadow:none}
+.front h2{font-weight:500;letter-spacing:8px;font-size:clamp(26px,5vw,38px);margin:14px 0 9px;color:#87465f;transform:translateZ(40px)}
+.name{font-size:18px;letter-spacing:4px;color:#986779;margin:0 0 16px}
+.intro{max-width:470px;font-size:14px;line-height:2;color:#8f6877;margin:0}
+.ornament{display:flex;align-items:center;gap:12px;color:#ce8ba0;margin:20px 0 4px;font-size:18px}
+.ornament:before,.ornament:after{content:"";height:1px;width:55px;background:#d9a8b7}
+.corner{position:absolute;font-size:35px;color:#d98da5;opacity:.8}.c1{top:29px;left:34px}.c2{bottom:29px;right:34px;transform:rotate(180deg)}
+.btnrow{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:27px}
+button{font:inherit;border:0;cursor:pointer;border-radius:99px;padding:13px 23px;letter-spacing:1px;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-3px)}
+.btn-main{color:white;background:linear-gradient(120deg,#e77b9b,#b66fba);box-shadow:0 9px 22px #b25d9360}
+.btn-light{color:#95566d;background:#fff9f5;border:1px solid #e8bdcb;box-shadow:0 6px 15px #9d60751a}
+.back-content{padding-top:45px;padding-bottom:38px}
+.back .eyebrow{font-size:11px;letter-spacing:5px;color:#bd7892}
+.back h2{font-family:Georgia,"Songti SC",serif;font-size:clamp(27px,5vw,38px);font-weight:400;letter-spacing:4px;color:#9b5875;margin:13px 0 7px}
+.back .sub{font-size:12px;letter-spacing:3px;color:#b4869b;margin-bottom:23px}
+.message{max-width:560px;text-align:left;font-size:14px;line-height:2.15;color:#705666}
+.message p{margin:0 0 12px}
+.quote{font-family:Georgia,"Songti SC",serif;font-size:20px;color:#c16e8d;margin:9px 0 0;letter-spacing:2px}
+.footer{font-size:12px;color:#a98297;letter-spacing:1px;margin-top:8px}
+.page-indicator{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:10px;letter-spacing:4px;color:#c394a7}
+.hint{text-align:center;color:#b9a2c6;font-size:11px;letter-spacing:1px;margin-top:20px}
+.floating{position:fixed;pointer-events:none;z-index:5;animation:drift 9s ease-in-out infinite;filter:drop-shadow(0 3px 8px #f4a8c544)}
+.f1{left:8%;top:24%;font-size:25px}.f2{right:10%;top:20%;font-size:19px;animation-delay:2s}.f3{left:13%;bottom:16%;font-size:20px;animation-delay:4s}.f4{right:8%;bottom:18%;font-size:26px;animation-delay:1s}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-22px) rotate(12deg)}}
+@media(max-width:600px){.scene{padding:30px 13px}.heading{margin-bottom:22px}.card-shell,.face,.front-content,.back-content{min-height:600px}.front-content,.back-content{padding:38px 29px}.message{font-size:13px;line-height:2}.btnrow{margin-top:20px}.page-indicator{bottom:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<div class="floating f1">✧</div><div class="floating f2">♡</div><div class="floating f3">✦</div><div class="floating f4">❀</div>
+<main class="scene">
+ <div class="scene-inner" id="tilt">
+  <header class="heading">
+   <div class="kicker">A SPECIAL DAY · 2026</div>
+   <h1>一封特别的生日祝福</h1>
+   <p>把美好的祝愿，送给今天的主角</p>
+  </header>
+  <div class="stage">
+   <section class="card-shell" id="card">
+    <article class="face front">
+     <span class="corner c1">✧</span><span class="corner c2">✧</span>
+     <div class="front-content">
+      <div class="seal">Y</div>
+      <div class="small-line">HAPPY BIRTHDAY</div>
+      <div class="number">22<span>岁</span></div>
+      <h2>生日快乐</h2>
+      <p class="name">姚 · 喜 · 丹</p>
+      <p class="intro">新的一岁，愿你眼里有光、心中有梦。<br>愿日子明朗，万事顺意，所行皆坦途。</p>
+      <div class="ornament">✦　❀　✦</div>
+      <div class="btnrow"><button class="btn-main" onclick="turnToBack()">翻开祝福 · 下一页 →</button></div>
+     </div>
+     <div class="page-indicator">01　/　02</div>
+    </article>
+    <article class="face back">
+     <div class="back-content">
+      <div class="eyebrow">A WISH FOR YOUR FUTURE</div>
+      <h2>愿努力皆有回响</h2>
+      <div class="sub">写给正在为目标努力的你</div>
+      <div class="message">
+       <p>姚喜丹，愿你在新的一岁里，继续带着坚定和勇气，奔向自己想去的远方。</p>
+       <p>考研的路或许漫长，复习的日子也难免辛苦。但那些认真读过的书、做过的题，以及每一次咬牙坚持的时刻，都不会白费，它们正在一点点变成你的底气。</p>
+       <p>愿你备考时保持专注，也记得照顾好自己；遇到难题时沉着应对，感到疲惫时适当休息。别被一时的起伏影响，相信长期积累的力量。</p>
+       <p>愿你落笔从容，答题顺利，所有努力都能收获理想的回报。愿来年此时，能听到你说出那句：成功上岸！</p>
+      </div>
+      <div class="quote">「心有所期，定有所成。」</div>
+      <div class="footer">祝生日快乐，也祝考研顺利、前程似锦。</div>
+      <div class="btnrow">
+       <button class="btn-light" onclick="turnToFront()">← 返回第一页</button>
+       <button class="btn-main" onclick="sendGoodLuck()">收下这份好运 ✨</button>
+      </div>
+     </div>
+     <div class="page-indicator">02　/　02</div>
+    </article>
+   </section>
+  </div>
+  <div class="hint">试着移动鼠标，感受卡片的立体视差效果 · 点击按钮翻页</div>
+ </div>
+</main>
+<script>
+const card=document.getElementById('card');
+const tilt=document.getElementById('tilt');
+function turnToBack(){card.classList.add('flipped');}
+function turnToFront(){card.classList.remove('flipped');}
+if(window.matchMedia('(hover:hover)').matches){
+ document.addEventListener('pointermove',e=>{
+  const x=(e.clientX/window.innerWidth-.5);
+  const y=(e.clientY/window.innerHeight-.5);
+  tilt.style.transform=`rotateY(${x*5}deg) rotateX(${-y*4}deg)`;
+ });
+ document.addEventListener('pointerleave',()=>tilt.style.transform='rotateY(0) rotateX(0)');
+}
+function sendGoodLuck(){
+ const colors=['#ffd3df','#f8dca0','#e9b7ee','#fff1f5'];
+ for(let i=0;i<42;i++){
+  const el=document.createElement('i');
+  el.textContent=['✦','♡','✧','❀'][Math.floor(Math.random()*4)];
+  el.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:-25px;z-index:9;font-style:normal;color:${colors[i%colors.length]};font-size:${12+Math.random()*20}px;pointer-events:none;transition:transform ${2+Math.random()*1.5}s ease,opacity 3s`;
+  document.body.appendChild(el);
+  requestAnimationFrame(()=>{el.style.transform=`translate(${Math.random()*150-75}px,${75+Math.random()*90}vh) rotate(${Math.random()*520}deg)`;el.style.opacity='0'});
+  setTimeout(()=>el.remove(),4000);
+ }
+}
+</script>
+</body>
+</html>
